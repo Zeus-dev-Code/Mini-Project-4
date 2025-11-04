@@ -1,0 +1,39 @@
+/* Header */
+.header-box {
+    -fx-background-color: #f22828;
+    -fx-background-radius: 10;
+    -fx-padding: 10;
+}
+.title-label {
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+/* TextFields with small red border around the field */
+.red-field {
+    -fx-background-color: white;
+    -fx-border-color: #f22828;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-padding: 4 6 4 6;
+}
+
+/* Buttons */
+.order-button {
+    -fx-background-color: #f22828;
+    -fx-text-fill: white;
+    -fx-background-radius: 20;
+    -fx-padding: 6 20 6 20;
+    -fx-font-weight: bold;
+}
+.order-button:hover {
+    -fx-background-color: #ff4d4d;
+    -fx-cursor: hand;
+}
+
+/* Error Label */
+.error-label {
+    -fx-text-fill: red;
+    -fx-font-weight: bold;
+}
