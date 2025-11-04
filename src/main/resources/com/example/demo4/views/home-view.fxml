@@ -35,7 +35,8 @@
                 <Insets left="25.0" right="25.0" />
             </HBox.margin>
             <children>
-                <Button mnemonicParsing="false" prefHeight="40.0" prefWidth="257.0"
+                <Button fx:id="OrderMngBtn" mnemonicParsing="false"
+                        onAction="#openOrderMng" prefHeight="40.0" prefWidth="257.0"
                         style="-fx-background-color: #f22828;" text="Orders Management"
                         textFill="WHITE">
                     <font>

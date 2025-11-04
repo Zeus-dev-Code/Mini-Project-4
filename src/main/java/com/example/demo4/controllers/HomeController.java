@@ -10,17 +10,20 @@ import javafx.stage.Stage;
 
 public class HomeController {
     @FXML
-    private Button personsMngBtn;
+
+    private Button OrderMngBtn;
+
     @FXML
     private Button carPartsMngBtn;
 
     @FXML
-    void openPersonsMng(ActionEvent event) throws Exception {
-        FXMLLoader fxmlLoader = new FXMLLoader(this.getClass().getResource("/com/example/demo4/views/Persons-view.fxml"));
+
+    void openOrderMng(ActionEvent event) throws Exception {
+        FXMLLoader fxmlLoader = new FXMLLoader(this.getClass().getResource("/com/example/demo4/views/order-view.fxml"));
         Scene scene = new Scene((Parent)fxmlLoader.load(), (double)1282.0F, (double)690.0F);
         Stage stage = new Stage();
         stage.setResizable(false);
-        stage.setTitle("Persons Management");
+        stage.setTitle("Order Management");
         stage.setScene(scene);
         stage.show();
     }
