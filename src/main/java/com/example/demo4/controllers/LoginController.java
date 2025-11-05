@@ -25,7 +25,7 @@ public class LoginController {
     void login(ActionEvent event) throws Exception {
         String username = this.usernameFld.getText();
         String password = this.passwordFld.getText();
-        if (username.equals("Zeus-Dev") && password.equals("666666")) {
+        if (username.equals("Zeus-Dev") && password.equals("666666")||username.equals("Norman") && password.equals("123456")) {
             FXMLLoader fxmlLoader = new FXMLLoader(this.getClass().getResource("/com/example/demo4/views/Home-view.fxml"));
             Scene scene = new Scene((Parent)fxmlLoader.load());
             Stage stage = new Stage();
